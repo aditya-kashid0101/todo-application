@@ -1,0 +1,10 @@
+body{
+    margin:0;
+}
+.flex{
+    display: flex;
+}
+.delete{
+    margin: 10px;
+    padding: 5px;
+}
